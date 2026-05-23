@@ -1,0 +1,53 @@
+# LexiGuard Configuration
+# Default settings for legal document analysis
+
+# Supported jurisdictions for comparison analysis
+jurisdictions:
+  - US
+  - EU
+  - UK
+  - APAC
+
+# Regulations to check during compliance analysis
+regulations:
+  - GDPR
+  - CCPA
+  - MiCA
+  - DORA
+  - SOX
+  - Consumer Protection
+
+# AI/LLM configuration
+ai:
+  model: gpt-4o-mini
+  temperature: 0.3
+  max_tokens: 4096
+  chain_of_thought: true
+  timeout: 120
+
+# Analysis settings
+analysis:
+  max_clause_depth: 50
+  parallel_analyses: 4
+  include_plain_language: true
+  include_comparison: false
+
+# Risk scoring weights (higher = more impact on overall score)
+risk_weights:
+  financial: 1.5
+  legal: 1.3
+  compliance: 1.4
+  operational: 1.0
+  reputational: 0.8
+  data_security: 1.2
+  business_continuity: 1.1
+  relationship: 0.7
+  intellectual_property: 1.0
+  employment: 0.9
+
+# Token budget estimates (per document)
+token_budgets:
+  clause_analysis: 80000       # ~60-100K tokens per clause deep analysis
+  full_contract: 3500000       # ~2-5M tokens for full contract
+  compliance_check: 2000000    # ~1-3M tokens for compliance analysis
+  daily_budget: 20000000       # ~20M+ tokens daily capacity

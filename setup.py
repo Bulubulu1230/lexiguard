@@ -1,0 +1,53 @@
+from setuptools import setup, find_packages
+
+setup(
+    name="lexiguard",
+    version="1.0.0",
+    description="AI-powered legal document analysis with deep regulatory reasoning",
+    long_description=open("README.md").read(),
+    long_description_content_type="text/markdown",
+    author="Bulubulu1230",
+    author_email="bulubulu1230@users.noreply.github.com",
+    url="https://github.com/Bulubulu1230/lexiguard",
+    license="MIT",
+    packages=find_packages(),
+    python_requires=">=3.10",
+    install_requires=[
+        "httpx>=0.25.0",
+        "pyyaml>=6.0",
+        "pydantic>=2.0",
+    ],
+    extras_require={
+        "dev": [
+            "pytest>=7.0",
+            "pytest-asyncio>=0.21",
+            "black>=23.0",
+            "ruff>=0.1.0",
+            "mypy>=1.0",
+        ],
+    },
+    keywords=[
+        "legal-tech",
+        "compliance",
+        "AI",
+        "contract-analysis",
+        "GDPR",
+        "CCPA",
+        "risk-assessment",
+        "privacy-policy",
+        "legal-ai",
+        "document-analysis",
+    ],
+    classifiers=[
+        "Development Status :: 4 - Beta",
+        "Intended Audience :: Legal Industry",
+        "Intended Audience :: Developers",
+        "License :: OSI Approved :: MIT License",
+        "Programming Language :: Python :: 3",
+        "Programming Language :: Python :: 3.10",
+        "Programming Language :: Python :: 3.11",
+        "Programming Language :: Python :: 3.12",
+        "Topic :: Software Development :: Libraries :: Python Modules",
+        "Topic :: Text Processing :: Linguistic",
+    ],
+)
